@@ -26,7 +26,7 @@
 
 
 <!--Intro start-->
-- 🔭 I’m currently working on **Blockchain, React, React Native, Nodejs, MongoDB**
+- 🔭 I’m currently working on **LLMs, RAGs, React, React Native, Nodejs, MongoDB**
 
 - 🤖 I've keen interest in Artificial Intelligence, Machine Learning and Blockchain along with Web Development.
 
