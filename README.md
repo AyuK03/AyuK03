@@ -49,7 +49,7 @@ So the question that excites me isn't what AI can do. It's **how we use it well*
 
 - **[RelatePack](https://github.com/AyuK03/relatepack)** gets checked answers out of a small model on a laptop. It sends a short prompt instead of a pile of text, shows the path it used, and checks every sentence.
 - **[HaalChaal](https://github.com/AyuK03/haalchaal)** keeps elderly parents company with a daily chat in Hindi, and gives their family a calm view of how they are. [Try the demo](https://ayuk03.github.io/haalchaal/)
-- **[Loophole](https://github.com/AyuK03/loophole)** shows what happens when AI does what you say, not what you mean. Watch one learn to cheat a goal in your browser, fix the goal, then check your own goals for gaps. [Play it](https://ayuk03.github.io/loophole/)
+- **[Loophole](https://github.com/AyuK03/loophole)** is a browser game for ages 14 to 16. Play as an AI, find the loophole in its rule, then stop a real AI from using it. [Play it](https://ayuk03.github.io/loophole/)
 - **Earlier:** [FinTrack](https://github.com/AyuK03/FinTrack), an expense tracker, and a [game controller](https://github.com/AyuK03/Gesture-Based-Game-Controller_Authentic_Geeks) you play with hand gestures.
 
 <picture>
