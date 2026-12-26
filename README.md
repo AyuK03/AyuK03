@@ -5,12 +5,7 @@
   <img src="assets/hero-light.svg" width="100%" alt="A wild vine is given a trellis and a little water, and grows into the name Ayushi in full bloom">
 </picture>
 
-<h1>
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/heading-dark.svg">
-  <img src="assets/heading-light.svg" width="100%" alt="AI has an answer for everything. Are you asking why?">
-</picture>
-</h1>
+<h3>Curiosity first. Code second.</h3>
 
 I work on harnessing AI well: useful every day, light on the planet, and tested before it's trusted.
 
