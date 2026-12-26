@@ -85,3 +85,5 @@ Every lit square is a day I showed up and built something. A year of that raises
 </div>
 
 <p align="center"><sub>Thanks for stopping by. If you work on making AI safer, come and say hello.</sub></p>
+
+<p align="center"><sub>© 2026 Ayushi Kandpal. Designed with care. If it inspires something of yours, I'd love to hear about it.</sub></p>
