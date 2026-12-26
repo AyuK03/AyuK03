@@ -41,10 +41,15 @@ So the question that excites me isn't what AI can do. It's **how we use it well*
   <source media="(prefers-color-scheme: dark)" srcset="assets/haalchaal-dark.svg">
   <img src="assets/haalchaal-light.svg" width="400" alt="HaalChaal: a home, a short daily chat in Hindi, and a note for the family">
 </picture></a>
+<a href="https://github.com/AyuK03/loophole"><picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/loophole-dark.svg">
+  <img src="assets/loophole-light.svg" width="400" alt="Loophole: told only not to lose, an AI pauses the game forever; told to keep playing too, it plays">
+</picture></a>
 </p>
 
 - **[RelatePack](https://github.com/AyuK03/relatepack)** gets checked answers out of a small model on a laptop. It sends a short prompt instead of a pile of text, shows the path it used, and checks every sentence.
 - **[HaalChaal](https://github.com/AyuK03/haalchaal)** keeps elderly parents company with a daily chat in Hindi, and gives their family a calm view of how they are. [Try the demo](https://ayuk03.github.io/haalchaal/)
+- **[Loophole](https://github.com/AyuK03/loophole)** shows what happens when AI does what you say, not what you mean. Watch one learn to cheat a goal in your browser, fix the goal, then check your own goals for gaps. [Play it](https://ayuk03.github.io/loophole/)
 - **Earlier:** [FinTrack](https://github.com/AyuK03/FinTrack), an expense tracker, and a [game controller](https://github.com/AyuK03/Gesture-Based-Game-Controller_Authentic_Geeks) you play with hand gestures.
 
 <picture>
