@@ -1,77 +1,87 @@
-
-<!--horizontal divider(gradiant)-->
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif">
-
-<!--h1 without bottom border-->
-<div id="user-content-toc">
-  <ul align="center">
-    <summary><h1 style="display: inline-block">Hi 👋, I'm Ayushi Kandpal</h1></summary>
-  </ul>
-</div>
-
-
-<!--- snake -->
 <div align="center">
-  <img  src="github-user-contribution-ak.svg"
-       alt="snake" /></a>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg">
+  <img src="assets/hero-light.svg" width="100%" alt="A wild vine is given a trellis and a little water, and grows into the name Ayushi in full bloom">
+</picture>
+
+<h1>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/heading-dark.svg">
+  <img src="assets/heading-light.svg" width="100%" alt="AI has an answer for everything. Are you asking why?">
+</picture>
+</h1>
+
+I work on harnessing AI well: useful every day, light on the planet, and tested before it's trusted.
+
+[Email](mailto:kandpalharayu@gmail.com) · [LinkedIn](https://www.linkedin.com/in/ayushi-k-b84b63219/) · [Hashnode](https://hashnode.com/@Ak01) · [Discord](https://discordapp.com/users/918359720698478672)
+
 </div>
 
+## About me
 
-<!--h2 without bottom border-->
-<div id="user-content-toc">
-  <ul align="center">
-    <summary><h2 style="display: inline-block">Data is the new science. Are you asking the right questions?</h2></summary>
-  </ul>
-</div>
+AI is everywhere now, and almost anyone can use it. I love that. It can take the small, tiring parts out of an ordinary day and give people their time back.
 
+So the question that excites me isn't what AI can do. It's **how we use it well**: getting real help from it without wasting water and energy, and without it quietly doing something wrong behind your back. That is what I build for, and what I love working on.
 
-<!--Intro start-->
-- 🔭 I’m currently working on **LLMs, RAGs, React, React Native, Nodejs, MongoDB**
+- **AI for everyday life.** Keeping a parent company, answering a question from your own notes. Small things that make a day easier.
+- **Only as much AI as the job needs.** Every prompt costs energy and water. I like small models, short prompts, and plain code wherever plain code will do.
+- **Guardrails first.** Decide what AI must never do before it does anything. In a crisis, HaalChaal follows a fixed script and never improvises.
+- **Evals and testing.** I want to find the failure before a person does. HaalChaal's safety evals run on every push, and a missed gate fails the build.
+- B.Tech CSE graduate, NIT Goa. Keen to work on the **AI safety** frontier.
 
-- 🤖 I've keen interest in Artificial Intelligence, Machine Learning and Blockchain along with Web Development.
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/divider-dark.svg">
+  <img src="assets/divider-light.svg" width="100%" alt="">
+</picture>
 
-<!-- 📝 I regularly write articles on [Hashnode](https://1010nishant.hashnode.dev/)-->
+## What I'm building
 
-<!--- 💬 Ask me about **AWS, react, react-native, nodejs, mongoDB**-->
-
-- 📫 Feel free to reach me out **kandpalharayu@gmail.com**
-
-- 🏠 Don't hesitate to drop me a **👋** on Discord –  [Eclipse](https://discordapp.com/users/918359720698478672) my username!
-<!--Intro end-->
-
-<!--h1 without bottom border-->
-<div id="user-content-toc">
-  <ul align="center">
-    <summary><h2 style="display: inline-block">Technologies That I Know👨🏻‍💻</h2></summary>
-  </ul>
-</div>
-<!--tech stack icons-->
 <p align="center">
-  <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=py,c,cpp,css,html,java,js,django,opencv,pytorch,discord,figma,git,github,linux,mysql,nodejs,react,vscode&perline=14" />
-  </a>
+<a href="https://github.com/AyuK03/relatepack"><picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/relatepack-dark.svg">
+  <img src="assets/relatepack-light.svg" width="400" alt="RelatePack: a path lights up in a graph, then each sentence is checked">
+</picture></a>
+<a href="https://github.com/AyuK03/haalchaal"><picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/haalchaal-dark.svg">
+  <img src="assets/haalchaal-light.svg" width="400" alt="HaalChaal: a home, a short daily chat in Hindi, and a note for the family">
+</picture></a>
 </p>
 
+- **[RelatePack](https://github.com/AyuK03/relatepack)** gets checked answers out of a small model on a laptop. It sends a short prompt instead of a pile of text, shows the path it used, and checks every sentence.
+- **[HaalChaal](https://github.com/AyuK03/haalchaal)** keeps elderly parents company with a daily chat in Hindi, and gives their family a calm view of how they are. [Try the demo](https://ayuk03.github.io/haalchaal/)
+- **Earlier:** [FinTrack](https://github.com/AyuK03/FinTrack), an expense tracker, and a [game controller](https://github.com/AyuK03/Gesture-Based-Game-Controller_Authentic_Geeks) you play with hand gestures.
 
-<!-- Connect with me -->
-<!--h2 without bottom border-->
-<div id="user-content-toc">
-  <ul align="center">
-    <summary><h2 style="display: inline-block">Connect With Me🤝</h2></summary>
-  </ul>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/divider-dark.svg">
+  <img src="assets/divider-light.svg" width="100%" alt="">
+</picture>
+
+## Open source
+
+- <img src="https://img.shields.io/github/pulls/detail/state/kubeedge/ianvs/1170?label=&style=flat-square" alt="pull request status" align="center"> **kubeedge/ianvs**: [compute forget_rate over the old classes only](https://github.com/kubeedge/ianvs/pull/1170)
+- <img src="https://img.shields.io/github/pulls/detail/state/Apicurio/apicurio-registry/11824?label=&style=flat-square" alt="pull request status" align="center"> **Apicurio/apicurio-registry**: [deprecate a rate limit setting that has no effect](https://github.com/Apicurio/apicurio-registry/pull/11824)
+
+## Feed the snake, get a question
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/snake-dark.svg">
+  <img src="assets/snake-light.svg" width="100%" alt="A snake eats a year of my contributions, then plants marigolds that spell ASK WHY?">
+</picture>
+
+Every lit square is a day I showed up and built something. A year of that raises one very well-fed snake. It turns out to be a gardener, with a single question for every AI it meets.
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/divider-dark.svg">
+  <img src="assets/divider-light.svg" width="100%" alt="">
+</picture>
+
+## Tools I use
+
+<div align="center">
+
+<a href="https://skillicons.dev"><img src="https://skillicons.dev/icons?i=py,ts,js,react,nodejs,django,pytorch,opencv,mysql,java,cpp,c,html,css,git,github,linux,figma,vscode&perline=10" alt="Python, TypeScript, JavaScript, React, Node.js, Django, PyTorch, OpenCV, MySQL, Java, C++, C, HTML, CSS, Git, GitHub, Linux, Figma, VS Code"></a>
+
 </div>
 
-<!--icons and links-->
-<p align="center">
-<a href="https://www.linkedin.com/in/ayushi-k-b84b63219/" target="blank"><img align="center" src="https://user-images.githubusercontent.com/88904952/234979284-68c11d7f-1acc-4f0c-ac78-044e1037d7b0.png" alt="linkedin" height="50" width="50" /></a>
-<a href="https://hashnode.com/@Ak01" target="blank"><img align="center" src="https://user-images.githubusercontent.com/88904952/234982196-562aea17-5532-4550-8c08-1c7cb994a541.png" alt="hashnode" height="50" width="50" /></a>
-<a href="https://discordapp.com/users/918359720698478672" target="blank"><img align="center" src="https://user-images.githubusercontent.com/88904952/234982627-019fd336-6248-453c-9b05-97c13fd1d207.png" alt="discord" height="50" width="50" /></a>
-  
-</p>
-
-<!--horizontal divider(gradiant)-->
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif">
-
-Credit: [AyuK03](https://github.com/AyuK03)
-
-Last Edited on: 14/07/2024
+<p align="center"><sub>Thanks for stopping by. If you work on making AI safer, come and say hello.</sub></p>
